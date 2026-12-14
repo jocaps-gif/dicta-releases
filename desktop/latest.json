@@ -1,0 +1,11 @@
+{
+  "version": "0.2.5",
+  "notes": "Couleur de l'application au choix, barre Corriger et Commande sur le clavier Android, liste Style par application lisible, soulignements du correcteur limités au texte en cours de saisie.",
+  "pub_date": "2026-12-14T15:44:08Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcVkyc3ZMZnJNT3RuYUpjUmxBSkJMcmd6bFhRSVlZQ28zZUpNZjI0MHcvRzduaXhvK20rN0NQdjJkM25sWkdCK2l0QjQ5Q1J1SitKYmxtZHpGT2NTT1g1V3NqQ1YreUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjYzMDE1CWZpbGU6RGljdGFfMC4yLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi41ClJGZHk2akxzQ0ZucHZYRDZUdkd6NC8xa3FWeTJ2RmkyeDEwZjdTTStsTUZuaU1Gd0t4UGZOUldWMDZpUXBhbkcxaDZtL2NyMldLanl4WU5FWVVXeER3PT0K",
+      "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.5/Dicta_0.2.5_x64-setup.exe"
+    }
+  }
+}
