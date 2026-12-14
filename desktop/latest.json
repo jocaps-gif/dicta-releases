@@ -1,11 +1,11 @@
 {
-  "version": "0.2.6",
-  "notes": "Clavier Android : suggestions de mots, correction automatique sûre (accents, fautes, espaces oubliées, accords, peux-tu), mot suivant, emoji, double espace, ponctuation française. PC : bouton Obtenir une clé réparé.",
-  "pub_date": "2026-12-14T16:43:18Z",
+  "version": "0.2.7",
+  "notes": "Clé API guidée en 3 étapes et vérifiée au collage. Mes informations : téléphones, e-mails, SIRET, IBAN… insérés en disant « mon IBAN ». Clavier Android : touche emoji.",
+  "pub_date": "2026-12-14T18:11:53Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcVkyc3ZMZnJNT2d4SnRoUFFDWjB4bXowcyt1eHYyTmtFekd5N2hvUE5YTm45dWVoQi9TOHVJbzlza0w1Y1huRlRrUWNwVVQrNlJ3Zm9hQXAxdXFmN1VQVERFY2pOU0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjY2NTgxCWZpbGU6RGljdGFfMC4yLjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi42Cm5TU3ZUenRBTkFpU1Z4Q0FBS0dvRWJjWFVuT1QwYzZyUGdsUVhsYUlRRFJ6K3lPSWhZWDVyUHNucEZwQ1BQZUJhK2g5aVowbS8yRXVkczhNN3VKQ0N3PT0K",
-      "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.6/Dicta_0.2.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcVkyc3ZMZnJNT2dJQm9YSDB2Z0FCVVpjaEpYd1MvbDJoOGEyN2h0c3I2MjVXS3lRRXNhR3RlRzd3cnQvZjhRUWE4ODNRTmFOMU1oVXV3U01GZzRiUVo5bFFsK3FZOHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjcxODgwCWZpbGU6RGljdGFfMC4yLjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi43CmdFeUlsTmZkaTFiRHlDUWIrSis3WTRaMVdJZlpSR0poSklSQ0g5MUNtV1ZPbFVIWkl1MzdyM1pxRFFKVEZSZXZVUnlDUnV6aTJuT1RrWGhUSlkvQ0FRPT0K",
+      "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.7/Dicta_0.2.7_x64-setup.exe"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "0.2.6",
-  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.6/dicta-0.2.6.apk",
-  "sha256": "38ad9a8b12e416328b8158abfc9fa3425a0f74a5bdde3408629f696c63b5659a",
-  "notes": "Clavier Android : suggestions de mots, correction automatique sûre (accents, fautes, espaces oubliées, accords, peux-tu), mot suivant, emoji, double espace, ponctuation française. PC : bouton Obtenir une clé réparé."
+  "versionCode": 9,
+  "versionName": "0.2.7",
+  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.7/dicta-0.2.7.apk",
+  "sha256": "ecbd0774ef607b03df6ddf08eced0370b9b4be5092f47b52870ddf2f24bc6314",
+  "notes": "Clé API guidée en 3 étapes et vérifiée au collage. Mes informations : téléphones, e-mails, SIRET, IBAN… insérés en disant « mon IBAN ». Clavier Android : touche emoji."
 }
