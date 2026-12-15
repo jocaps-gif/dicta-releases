@@ -1,11 +1,11 @@
 {
-  "version": "0.2.9",
-  "notes": "Clavier mobile : correction automatique bien plus fine (contexte de la phrase, fautes d'orthographe phonétiques, a/à, ou/où, et/est). Dictée : point final ajouté automatiquement.",
-  "pub_date": "2026-12-15T11:33:55Z",
+  "version": "0.2.10",
+  "notes": "Transcription : bascule automatique sur un autre moteur quand la limite gratuite de Groq est atteinte. Clavier : mots appris visibles et supprimables, apprentissage plus prudent. Raccourcis (ex-snippets) plus simples à ajouter. Recherche de mise à jour plus claire.",
+  "pub_date": "2026-12-15T12:23:30Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcVkyc3ZMZnJNT29LV1hzNm13OHBLQmJ0M2I0aFU1c0dOTXp0eDhOTVcrSVBTVHMzWjYwVnlDTFhSeUQ1M0c0dVlxMDVvMDZYSE9HUllqdTdEaG5BT0pwcVpOVWxvSXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM0MjEyCWZpbGU6RGljdGFfMC4yLjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi45CnZVZ3ZFbm5ITFQ2T0xlOWY0MTZ4NGg0TGhyUUErQ29Kc1JhQzV1cEhKM1hjc001TVZxaGFQdy93cFVSNksrOWRNREZsRjdDZFpyR2toL05rZ1ZCWEJ3PT0K",
-      "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.9/Dicta_0.2.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcVkyc3ZMZnJNT3I0bWpnWVJzZjA2bCtXaU1TaGR2L2U3cmQrdVRBc1EyeDlQd2ZYSDlMREJWUU5DRlFLYnlYTTJWVldjWkxvbjg4L3ZsNDlVSnovTjBtMys5WjErZ3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM3Mzc5CWZpbGU6RGljdGFfMC4yLjEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTAKSU82Z3VVVTlUcVhaRndZY3oyOFlXdUpNKzZjVEFRQzBiVTdkNWNpQWZRYlZ2Y2JCQzV4RXZtak16bVBSQk8veC9SYW5vTWlDSGJRUFZLeXg5dWtWQVE9PQo=",
+      "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.10/Dicta_0.2.10_x64-setup.exe"
     }
   }
 }

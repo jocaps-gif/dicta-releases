@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "0.2.9",
-  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.9/dicta-0.2.9.apk",
-  "sha256": "a15cb3e8c9c3d4eb5d17b7d7d169f2a9b0d654729a7482f22d062bae01dfab67",
-  "notes": "Clavier mobile : correction automatique bien plus fine (contexte de la phrase, fautes d'orthographe phonétiques, a/à, ou/où, et/est). Dictée : point final ajouté automatiquement."
+  "versionCode": 12,
+  "versionName": "0.2.10",
+  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.10/dicta-0.2.10.apk",
+  "sha256": "706e81d699f744edeb69aabcc2dd4cf150b685fd8f9b02e66ed644a4434c5d6c",
+  "notes": "Transcription : bascule automatique sur un autre moteur quand la limite gratuite de Groq est atteinte. Clavier : mots appris visibles et supprimables, apprentissage plus prudent. Raccourcis (ex-snippets) plus simples à ajouter. Recherche de mise à jour plus claire."
 }
