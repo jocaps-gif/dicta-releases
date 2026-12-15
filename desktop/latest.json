@@ -1,11 +1,11 @@
 {
-  "version": "0.2.7",
-  "notes": "Clé API guidée en 3 étapes et vérifiée au collage. Mes informations : téléphones, e-mails, SIRET, IBAN… insérés en disant « mon IBAN ». Clavier Android : touche emoji.",
-  "pub_date": "2026-12-14T18:11:53Z",
+  "version": "0.2.8",
+  "notes": "Correction IA de chaque phrase terminée (clavier mobile et PC). Recherche de mise à jour plus fréquente, avec un bouton. La dictée n'est plus relue une seconde fois.",
+  "pub_date": "2026-12-15T09:19:40Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcVkyc3ZMZnJNT2dJQm9YSDB2Z0FCVVpjaEpYd1MvbDJoOGEyN2h0c3I2MjVXS3lRRXNhR3RlRzd3cnQvZjhRUWE4ODNRTmFOMU1oVXV3U01GZzRiUVo5bFFsK3FZOHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjcxODgwCWZpbGU6RGljdGFfMC4yLjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi43CmdFeUlsTmZkaTFiRHlDUWIrSis3WTRaMVdJZlpSR0poSklSQ0g5MUNtV1ZPbFVIWkl1MzdyM1pxRFFKVEZSZXZVUnlDUnV6aTJuT1RrWGhUSlkvQ0FRPT0K",
-      "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.7/Dicta_0.2.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcVkyc3ZMZnJNT3NLVjdoTU9tRm42M0c0Skd0UUlPaGJQKy82K2MrZGlmY2hhVWtJMHN5SGxIVzlmR0xkRHV6VzV5Mlc2THFGMmFNOUZTNDU5WFJxV1JpVURyYVROQndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzI2MzI4CWZpbGU6RGljdGFfMC4yLjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi44CmlmaElJRytZS2FDZmJuQ0pENk0wUnh6aGVJS1NSc2xJbkRkZ0c4djNGNU1sZ1JNak5qVXVlaFVyTGNYOTdreVN5SDEvSXZuZ2hqRnB5WVJrVWhBcENRPT0K",
+      "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.8/Dicta_0.2.8_x64-setup.exe"
     }
   }
 }

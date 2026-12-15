@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "0.2.7",
-  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.7/dicta-0.2.7.apk",
-  "sha256": "ecbd0774ef607b03df6ddf08eced0370b9b4be5092f47b52870ddf2f24bc6314",
-  "notes": "Clé API guidée en 3 étapes et vérifiée au collage. Mes informations : téléphones, e-mails, SIRET, IBAN… insérés en disant « mon IBAN ». Clavier Android : touche emoji."
+  "versionCode": 10,
+  "versionName": "0.2.8",
+  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.8/dicta-0.2.8.apk",
+  "sha256": "40573a192a468b93305eb0894e94d1e2f15c5b52f4de5f49f9328539d7803e21",
+  "notes": "Correction IA de chaque phrase terminée (clavier mobile et PC). Recherche de mise à jour plus fréquente, avec un bouton. La dictée n'est plus relue une seconde fois."
 }
