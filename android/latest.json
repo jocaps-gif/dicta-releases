@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "0.2.10",
-  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.10/dicta-0.2.10.apk",
-  "sha256": "706e81d699f744edeb69aabcc2dd4cf150b685fd8f9b02e66ed644a4434c5d6c",
-  "notes": "Transcription : bascule automatique sur un autre moteur quand la limite gratuite de Groq est atteinte. Clavier : mots appris visibles et supprimables, apprentissage plus prudent. Raccourcis (ex-snippets) plus simples à ajouter. Recherche de mise à jour plus claire."
+  "versionCode": 13,
+  "versionName": "0.2.11",
+  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.11/dicta-0.2.11.apk",
+  "sha256": "d0c05ccc765e593cfd027e61db08a3b0d43e08150bd2d52230be6bea5af691d8",
+  "notes": "Les « ... » ajoutés quand on hésite sont retirés, et la dictée ne met plus de majuscule au milieu d'une phrase après une pause."
 }

@@ -1,11 +1,11 @@
 {
-  "version": "0.2.10",
-  "notes": "Transcription : bascule automatique sur un autre moteur quand la limite gratuite de Groq est atteinte. Clavier : mots appris visibles et supprimables, apprentissage plus prudent. Raccourcis (ex-snippets) plus simples à ajouter. Recherche de mise à jour plus claire.",
-  "pub_date": "2026-12-15T12:23:30Z",
+  "version": "0.2.11",
+  "notes": "Les « ... » ajoutés quand on hésite sont retirés, et la dictée ne met plus de majuscule au milieu d'une phrase après une pause.",
+  "pub_date": "2026-12-15T14:18:59Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcVkyc3ZMZnJNT3I0bWpnWVJzZjA2bCtXaU1TaGR2L2U3cmQrdVRBc1EyeDlQd2ZYSDlMREJWUU5DRlFLYnlYTTJWVldjWkxvbjg4L3ZsNDlVSnovTjBtMys5WjErZ3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM3Mzc5CWZpbGU6RGljdGFfMC4yLjEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTAKSU82Z3VVVTlUcVhaRndZY3oyOFlXdUpNKzZjVEFRQzBiVTdkNWNpQWZRYlZ2Y2JCQzV4RXZtak16bVBSQk8veC9SYW5vTWlDSGJRUFZLeXg5dWtWQVE9PQo=",
-      "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.10/Dicta_0.2.10_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcVkyc3ZMZnJNT2xmM01PNzdab2U1dHRKcjhWZ3FQR0hqZVBlaXlYcGlVNmJSSngreERXd1V1NEVkVGJJTTB3QVkvUGF6OE16b3lEVEFHOXI2YWMwQ2l3RUxxamNEdndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ0MzA0CWZpbGU6RGljdGFfMC4yLjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTEKSlUrQXQwMDhqa2F4RVpNa3k2Vm5GUjVHR0hjNCtLeWU0TkVaSDBTQ0lWbWFYUnovdWFtejFseVdObHRWcVBpU2kyUDFCQlZWMzF2aXNXa1UzU0lLQkE9PQo=",
+      "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.11/Dicta_0.2.11_x64-setup.exe"
     }
   }
 }
