@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "0.2.8",
-  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.8/dicta-0.2.8.apk",
-  "sha256": "40573a192a468b93305eb0894e94d1e2f15c5b52f4de5f49f9328539d7803e21",
-  "notes": "Correction IA de chaque phrase terminée (clavier mobile et PC). Recherche de mise à jour plus fréquente, avec un bouton. La dictée n'est plus relue une seconde fois."
+  "versionCode": 11,
+  "versionName": "0.2.9",
+  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.9/dicta-0.2.9.apk",
+  "sha256": "a15cb3e8c9c3d4eb5d17b7d7d169f2a9b0d654729a7482f22d062bae01dfab67",
+  "notes": "Clavier mobile : correction automatique bien plus fine (contexte de la phrase, fautes d'orthographe phonétiques, a/à, ou/où, et/est). Dictée : point final ajouté automatiquement."
 }

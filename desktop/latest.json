@@ -1,11 +1,11 @@
 {
-  "version": "0.2.8",
-  "notes": "Correction IA de chaque phrase terminée (clavier mobile et PC). Recherche de mise à jour plus fréquente, avec un bouton. La dictée n'est plus relue une seconde fois.",
-  "pub_date": "2026-12-15T09:19:40Z",
+  "version": "0.2.9",
+  "notes": "Clavier mobile : correction automatique bien plus fine (contexte de la phrase, fautes d'orthographe phonétiques, a/à, ou/où, et/est). Dictée : point final ajouté automatiquement.",
+  "pub_date": "2026-12-15T11:33:55Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcVkyc3ZMZnJNT3NLVjdoTU9tRm42M0c0Skd0UUlPaGJQKy82K2MrZGlmY2hhVWtJMHN5SGxIVzlmR0xkRHV6VzV5Mlc2THFGMmFNOUZTNDU5WFJxV1JpVURyYVROQndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzI2MzI4CWZpbGU6RGljdGFfMC4yLjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi44CmlmaElJRytZS2FDZmJuQ0pENk0wUnh6aGVJS1NSc2xJbkRkZ0c4djNGNU1sZ1JNak5qVXVlaFVyTGNYOTdreVN5SDEvSXZuZ2hqRnB5WVJrVWhBcENRPT0K",
-      "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.8/Dicta_0.2.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcVkyc3ZMZnJNT29LV1hzNm13OHBLQmJ0M2I0aFU1c0dOTXp0eDhOTVcrSVBTVHMzWjYwVnlDTFhSeUQ1M0c0dVlxMDVvMDZYSE9HUllqdTdEaG5BT0pwcVpOVWxvSXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM0MjEyCWZpbGU6RGljdGFfMC4yLjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi45CnZVZ3ZFbm5ITFQ2T0xlOWY0MTZ4NGg0TGhyUUErQ29Kc1JhQzV1cEhKM1hjc001TVZxaGFQdy93cFVSNksrOWRNREZsRjdDZFpyR2toL05rZ1ZCWEJ3PT0K",
+      "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.9/Dicta_0.2.9_x64-setup.exe"
     }
   }
 }
