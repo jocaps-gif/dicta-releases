@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "0.2.13",
-  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.13/dicta-0.2.13.apk",
-  "sha256": "0b73b9d820c8058ec973a6ff92ffdd4abc5e0a2b3bdac37a29d250409377f0a6",
-  "notes": "Clavier : correction automatique plus agressive (réglable Agressif / Prudent), petits mots corrigés selon les mots voisins, relecture IA après une pause si un mot reste douteux."
+  "versionCode": 16,
+  "versionName": "0.2.14",
+  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.14/dicta-0.2.14.apk",
+  "sha256": "77db389dc3c67fc6612719699a09205e3fbac87231cfc5c51494a9b4a6b6f21b",
+  "notes": "Clavier Android : panneau d'emojis défilant (environ 600 emojis par catégories, récents). PC : aperçu du texte déjà transcrit pendant la dictée."
 }

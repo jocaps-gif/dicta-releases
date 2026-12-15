@@ -1,11 +1,11 @@
 {
-  "version": "0.2.12",
-  "notes": "Micro instantané sur le clavier Android : la dictée démarre dès l'appui. Correction automatique du clavier plus complète, le mot précédent est revu avec le suivant.",
-  "pub_date": "2026-12-15T15:52:22Z",
+  "version": "0.2.14",
+  "notes": "Clavier Android : panneau d'emojis défilant (environ 600 emojis par catégories, récents). PC : aperçu du texte déjà transcrit pendant la dictée.",
+  "pub_date": "2026-12-15T21:16:58Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcVkyc3ZMZnJNT2wxQkhnZmE4NjZWcnNoZ0N2bGh6Y214bTJtN2RjMnR4dnpkUjMzZUtFRWpKTjZBeXpWUU1OZVBiMWVlaGZuUEpLVkNjaEJmZkFaTzNzbHBSRS8yQ2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ5OTExCWZpbGU6RGljdGFfMC4yLjEyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTIKZytEWE9EcmFlcWZxdzByeHlCTW1OMkFTQkE0MEgwVFZDWEJ4RlowNGgvSlZYMER3cmJUL1FqOUJ2cjdYL0J5dlFjaE5aTlZPaENlYVFacXNPb2lKQmc9PQo=",
-      "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.12/Dicta_0.2.12_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcVkyc3ZMZnJNT3VrM21pUVdxdXZ3VHRESjYzcU1INFkrK2RHNE1wU1NKU1N1YzlYYnJRUFlqV3pYcTZ5K1FqK1RsNmJvTWIrNEp0NjJ2SDJpbjBsQjJjQ05NU3gvUXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY5NDEwCWZpbGU6RGljdGFfMC4yLjE0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTQKd3cxOGJUZmR4UVVDK2VQc3VlY21CeGx2V05ZNmQ2UU5TZllybkNwdnVqMTQ1RW9OcDV4WW1OQkZIa2hFNEEyUURhSlFsSWhYNVprNS81YWp0aUdZQ2c9PQo=",
+      "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.14/Dicta_0.2.14_x64-setup.exe"
     }
   }
 }
