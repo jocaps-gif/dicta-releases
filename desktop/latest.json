@@ -1,11 +1,11 @@
 {
-  "version": "0.2.11",
-  "notes": "Les « ... » ajoutés quand on hésite sont retirés, et la dictée ne met plus de majuscule au milieu d'une phrase après une pause.",
-  "pub_date": "2026-12-15T14:18:59Z",
+  "version": "0.2.12",
+  "notes": "Micro instantané sur le clavier Android : la dictée démarre dès l'appui. Correction automatique du clavier plus complète, le mot précédent est revu avec le suivant.",
+  "pub_date": "2026-12-15T15:52:22Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcVkyc3ZMZnJNT2xmM01PNzdab2U1dHRKcjhWZ3FQR0hqZVBlaXlYcGlVNmJSSngreERXd1V1NEVkVGJJTTB3QVkvUGF6OE16b3lEVEFHOXI2YWMwQ2l3RUxxamNEdndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ0MzA0CWZpbGU6RGljdGFfMC4yLjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTEKSlUrQXQwMDhqa2F4RVpNa3k2Vm5GUjVHR0hjNCtLeWU0TkVaSDBTQ0lWbWFYUnovdWFtejFseVdObHRWcVBpU2kyUDFCQlZWMzF2aXNXa1UzU0lLQkE9PQo=",
-      "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.11/Dicta_0.2.11_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcVkyc3ZMZnJNT2wxQkhnZmE4NjZWcnNoZ0N2bGh6Y214bTJtN2RjMnR4dnpkUjMzZUtFRWpKTjZBeXpWUU1OZVBiMWVlaGZuUEpLVkNjaEJmZkFaTzNzbHBSRS8yQ2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ5OTExCWZpbGU6RGljdGFfMC4yLjEyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTIKZytEWE9EcmFlcWZxdzByeHlCTW1OMkFTQkE0MEgwVFZDWEJ4RlowNGgvSlZYMER3cmJUL1FqOUJ2cjdYL0J5dlFjaE5aTlZPaENlYVFacXNPb2lKQmc9PQo=",
+      "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.12/Dicta_0.2.12_x64-setup.exe"
     }
   }
 }

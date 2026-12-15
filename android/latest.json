@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "0.2.11",
-  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.11/dicta-0.2.11.apk",
-  "sha256": "d0c05ccc765e593cfd027e61db08a3b0d43e08150bd2d52230be6bea5af691d8",
-  "notes": "Les « ... » ajoutés quand on hésite sont retirés, et la dictée ne met plus de majuscule au milieu d'une phrase après une pause."
+  "versionCode": 14,
+  "versionName": "0.2.12",
+  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.12/dicta-0.2.12.apk",
+  "sha256": "0db7eee180cd78361078fe5dbe28492643f426a6212b3f560e52d5419f737a2b",
+  "notes": "Micro instantané sur le clavier Android : la dictée démarre dès l'appui. Correction automatique du clavier plus complète, le mot précédent est revu avec le suivant."
 }
