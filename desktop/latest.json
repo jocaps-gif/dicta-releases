@@ -1,11 +1,11 @@
 {
-  "version": "0.2.15",
+  "version": "0.2.16",
   "notes": "Mots écrits en direct pendant la dictée, directement dans le champ. IA de secours : une autre clé prend le relais quand l'IA principale atteint sa limite. Limite de transcription atteinte : les mots écrits en direct restent.",
-  "pub_date": "2026-12-16T10:11:46Z",
+  "pub_date": "2026-12-16T10:25:52Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcVkyc3ZMZnJNT3V3R1VndE5jK05rbUhXSkhSY0Z2RW1FTTNieFo2TlN4bW03VjBtc0JMUDFqS3VPREtmMTBMU1BhTzNxV0J4UUdNSDVvbmJKRjN1Z1dJTGh0ZmxYaHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE1ODYxCWZpbGU6RGljdGFfMC4yLjE1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTUKdXVQanQ3dEZDK1I0eVQrZjkrWFEwQWlpaHRXYlZRMXZCTjRRdGw1cWlBSll4QlBRVHRPb2NOM01aZUVhSW5aUDdML25jRStuSERhcTFINXk4L0RQQUE9PQo=",
-      "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.15/Dicta_0.2.15_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcVkyc3ZMZnJNT3VmaTRLN1VSMTVIeTlzYlhxY1dKVUdUMGtqSDcxSS8vS1NnZmt5dDM0SkNjUldmakVTWWk2cGxieEZVRisvOWRwU29kSDA2SklOblFaSVZQdHc2NWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE2NzM5CWZpbGU6RGljdGFfMC4yLjE2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTYKZnFxYVk0TGVyUzdiSFp4akFyUnBxVVByOGp2NzhLY1kzOHNmeXZiQmNjZ0NCZ0V6Z3EwNU0wT0REeHZFRndDV0xMcVFlcUhJajNkd2dqb2F1Umo2RFE9PQo=",
+      "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.16/Dicta_0.2.16_x64-setup.exe"
     }
   }
 }
