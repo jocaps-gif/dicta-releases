@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "0.2.14",
-  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.14/dicta-0.2.14.apk",
-  "sha256": "77db389dc3c67fc6612719699a09205e3fbac87231cfc5c51494a9b4a6b6f21b",
-  "notes": "Clavier Android : panneau d'emojis défilant (environ 600 emojis par catégories, récents). PC : aperçu du texte déjà transcrit pendant la dictée."
+  "versionCode": 17,
+  "versionName": "0.2.15",
+  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.15/dicta-0.2.15.apk",
+  "sha256": "4a331b76f782cd1eea1395cf9a9da99a958cd087d3503c9814fe30307e821d84",
+  "notes": "Mots écrits en direct pendant la dictée, directement dans le champ. IA de secours : une autre clé prend le relais quand l'IA principale atteint sa limite. Limite de transcription atteinte : les mots écrits en direct restent."
 }
