@@ -1,11 +1,11 @@
 {
-  "version": "0.2.18",
-  "notes": "Moins d'appels au service de transcription : les dictées courtes partent en un seul envoi, et la relecture IA du clavier ne s'active que sur les phrases douteuses.",
-  "pub_date": "2026-12-16T16:03:46Z",
+  "version": "0.2.19",
+  "notes": "Presse-papiers : le texte collé est toujours le texte dicté, et votre copie est remise ensuite. Délai réduit entre la fin de la dictée et l'insertion, sur PC et sur téléphone.",
+  "pub_date": "2026-12-16T18:31:17Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcVkyc3ZMZnJNT2xmV3FTYWJUMDFCNDZoWFNKay9tY2dPTVpqMWQwOThXSHMvVXNiSmJUVHowS0JVWks1Rko3OHFvU1lITVFJZHZ5WlZNUUg4ZzJBbHliMW5EcXhTWEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM2ODM3CWZpbGU6RGljdGFfMC4yLjE4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTgKRC83dHBTVC95Ui9oS295TjFDVTVaQWJCd2VkK1o0djNVZktTakMvaEE2eG1nMkNWeVFkcjAvUVYyaENlWUJKcU0xRkNsZmZtRUlFdjR2Y0tKZU5ZQWc9PQo=",
-      "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.18/Dicta_0.2.18_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcVkyc3ZMZnJNT3JnNWpYNy9aeDJmdFZwRm41R2VsQU55MEMwN2cxKzVoOVZWOGJLalZ0R3diL2xNamVnWFoxQnZkdU5SMW9YQXZlZHR6N3ZUQmd4MjJIZ3h1VDlacGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQzMTEyCWZpbGU6RGljdGFfMC4yLjE5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTkKOW1qZUFEbXhlcEJFMFZlTnNqZmtkZFBhSkhEbTEvYUNCbzFqNkVkYWUzYkVVbHM0UngrWSt6MVhDWjZpdWtpZjROc2lHcERjVnFZVUtPUU9uVGo2QXc9PQo=",
+      "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.19/Dicta_0.2.19_x64-setup.exe"
     }
   }
 }

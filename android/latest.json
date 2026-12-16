@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "0.2.18",
-  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.18/dicta-0.2.18.apk",
-  "sha256": "3754befe902938092187b64c361f66c17366890c2b4d3ee5fc079ca8fc46301e",
-  "notes": "Moins d'appels au service de transcription : les dictées courtes partent en un seul envoi, et la relecture IA du clavier ne s'active que sur les phrases douteuses."
+  "versionCode": 21,
+  "versionName": "0.2.19",
+  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.19/dicta-0.2.19.apk",
+  "sha256": "85aa7dbb22eeb773856164115ecb451a8ca975962513ebe25c6c4d4725d35acc",
+  "notes": "Presse-papiers : le texte collé est toujours le texte dicté, et votre copie est remise ensuite. Délai réduit entre la fin de la dictée et l'insertion, sur PC et sur téléphone."
 }
