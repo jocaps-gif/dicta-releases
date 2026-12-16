@@ -1,11 +1,11 @@
 {
-  "version": "0.2.14",
-  "notes": "Clavier Android : panneau d'emojis défilant (environ 600 emojis par catégories, récents). PC : aperçu du texte déjà transcrit pendant la dictée.",
-  "pub_date": "2026-12-15T21:16:58Z",
+  "version": "0.2.15",
+  "notes": "Mots écrits en direct pendant la dictée, directement dans le champ. IA de secours : une autre clé prend le relais quand l'IA principale atteint sa limite. Limite de transcription atteinte : les mots écrits en direct restent.",
+  "pub_date": "2026-12-16T10:11:46Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcVkyc3ZMZnJNT3VrM21pUVdxdXZ3VHRESjYzcU1INFkrK2RHNE1wU1NKU1N1YzlYYnJRUFlqV3pYcTZ5K1FqK1RsNmJvTWIrNEp0NjJ2SDJpbjBsQjJjQ05NU3gvUXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY5NDEwCWZpbGU6RGljdGFfMC4yLjE0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTQKd3cxOGJUZmR4UVVDK2VQc3VlY21CeGx2V05ZNmQ2UU5TZllybkNwdnVqMTQ1RW9OcDV4WW1OQkZIa2hFNEEyUURhSlFsSWhYNVprNS81YWp0aUdZQ2c9PQo=",
-      "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.14/Dicta_0.2.14_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcVkyc3ZMZnJNT3V3R1VndE5jK05rbUhXSkhSY0Z2RW1FTTNieFo2TlN4bW03VjBtc0JMUDFqS3VPREtmMTBMU1BhTzNxV0J4UUdNSDVvbmJKRjN1Z1dJTGh0ZmxYaHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE1ODYxCWZpbGU6RGljdGFfMC4yLjE1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTUKdXVQanQ3dEZDK1I0eVQrZjkrWFEwQWlpaHRXYlZRMXZCTjRRdGw1cWlBSll4QlBRVHRPb2NOM01aZUVhSW5aUDdML25jRStuSERhcTFINXk4L0RQQUE9PQo=",
+      "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.15/Dicta_0.2.15_x64-setup.exe"
     }
   }
 }
