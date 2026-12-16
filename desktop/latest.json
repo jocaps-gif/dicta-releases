@@ -1,11 +1,11 @@
 {
-  "version": "0.2.16",
-  "notes": "Mots écrits en direct pendant la dictée, directement dans le champ. IA de secours : une autre clé prend le relais quand l'IA principale atteint sa limite. Limite de transcription atteinte : les mots écrits en direct restent.",
-  "pub_date": "2026-12-16T10:25:52Z",
+  "version": "0.2.17",
+  "notes": "Clavier : apostrophes oubliées, lettres manquantes et mots collés mieux corrigés (« cestvdevant » devient « c'est devant »). Texte dicté inséré plus vite sur PC et Android. Une question dictée est transcrite telle quelle, sans réponse de l'IA. PC : les mots en direct s'arrêtent net au relâchement des touches. IA de secours : clé vérifiée à l'enregistrement.",
+  "pub_date": "2026-12-16T14:54:50Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcVkyc3ZMZnJNT3VmaTRLN1VSMTVIeTlzYlhxY1dKVUdUMGtqSDcxSS8vS1NnZmt5dDM0SkNjUldmakVTWWk2cGxieEZVRisvOWRwU29kSDA2SklOblFaSVZQdHc2NWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE2NzM5CWZpbGU6RGljdGFfMC4yLjE2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTYKZnFxYVk0TGVyUzdiSFp4akFyUnBxVVByOGp2NzhLY1kzOHNmeXZiQmNjZ0NCZ0V6Z3EwNU0wT0REeHZFRndDV0xMcVFlcUhJajNkd2dqb2F1Umo2RFE9PQo=",
-      "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.16/Dicta_0.2.16_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcVkyc3ZMZnJNT2x2K2g5L3k5QnpCWlgxdXpiRW0wVGpBUlR6cGVGTjlCMWRZU2tEdHIwQzhkWkh1bDRXWVUyWU5ZQ3dRdSt5Z2ZBR3VnUVBxRjQ4ZlpTSmpoQVJMbHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDMyNjk4CWZpbGU6RGljdGFfMC4yLjE3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTcKcEo1dFlLVGpMV2RJM0k0cjAwazk5eElCcnNWYXp4ckh2alJwQ1VDNzhnVnFKTUtHd3RLMmV4NmtUdDlMZWtDaW1RYVpqZEd2MEFwdFR1ZERjWkRFQXc9PQo=",
+      "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.17/Dicta_0.2.17_x64-setup.exe"
     }
   }
 }

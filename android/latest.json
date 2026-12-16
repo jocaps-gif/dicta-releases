@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "0.2.16",
-  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.16/dicta-0.2.16.apk",
-  "sha256": "537d5869cde30e03fcaaa26e394f308c38323b25e1b44170e2a0a40988be03ca",
-  "notes": "Mots écrits en direct pendant la dictée, directement dans le champ. IA de secours : une autre clé prend le relais quand l'IA principale atteint sa limite. Limite de transcription atteinte : les mots écrits en direct restent."
+  "versionCode": 19,
+  "versionName": "0.2.17",
+  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.17/dicta-0.2.17.apk",
+  "sha256": "7bb73a14a7d6488fc9de4a086f8789ac3f04fd2daf3cf2163199bb17802596e2",
+  "notes": "Clavier : apostrophes oubliées, lettres manquantes et mots collés mieux corrigés (« cestvdevant » devient « c'est devant »). Texte dicté inséré plus vite sur PC et Android. Une question dictée est transcrite telle quelle, sans réponse de l'IA. PC : les mots en direct s'arrêtent net au relâchement des touches. IA de secours : clé vérifiée à l'enregistrement."
 }
