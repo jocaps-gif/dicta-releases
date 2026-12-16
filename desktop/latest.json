@@ -1,11 +1,11 @@
 {
-  "version": "0.2.17",
-  "notes": "Clavier : apostrophes oubliées, lettres manquantes et mots collés mieux corrigés (« cestvdevant » devient « c'est devant »). Texte dicté inséré plus vite sur PC et Android. Une question dictée est transcrite telle quelle, sans réponse de l'IA. PC : les mots en direct s'arrêtent net au relâchement des touches. IA de secours : clé vérifiée à l'enregistrement.",
-  "pub_date": "2026-12-16T14:54:50Z",
+  "version": "0.2.18",
+  "notes": "Moins d'appels au service de transcription : les dictées courtes partent en un seul envoi, et la relecture IA du clavier ne s'active que sur les phrases douteuses.",
+  "pub_date": "2026-12-16T16:03:46Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcVkyc3ZMZnJNT2x2K2g5L3k5QnpCWlgxdXpiRW0wVGpBUlR6cGVGTjlCMWRZU2tEdHIwQzhkWkh1bDRXWVUyWU5ZQ3dRdSt5Z2ZBR3VnUVBxRjQ4ZlpTSmpoQVJMbHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDMyNjk4CWZpbGU6RGljdGFfMC4yLjE3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTcKcEo1dFlLVGpMV2RJM0k0cjAwazk5eElCcnNWYXp4ckh2alJwQ1VDNzhnVnFKTUtHd3RLMmV4NmtUdDlMZWtDaW1RYVpqZEd2MEFwdFR1ZERjWkRFQXc9PQo=",
-      "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.17/Dicta_0.2.17_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcVkyc3ZMZnJNT2xmV3FTYWJUMDFCNDZoWFNKay9tY2dPTVpqMWQwOThXSHMvVXNiSmJUVHowS0JVWks1Rko3OHFvU1lITVFJZHZ5WlZNUUg4ZzJBbHliMW5EcXhTWEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM2ODM3CWZpbGU6RGljdGFfMC4yLjE4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTgKRC83dHBTVC95Ui9oS295TjFDVTVaQWJCd2VkK1o0djNVZktTakMvaEE2eG1nMkNWeVFkcjAvUVYyaENlWUJKcU0xRkNsZmZtRUlFdjR2Y0tKZU5ZQWc9PQo=",
+      "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.18/Dicta_0.2.18_x64-setup.exe"
     }
   }
 }

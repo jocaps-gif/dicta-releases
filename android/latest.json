@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "0.2.17",
-  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.17/dicta-0.2.17.apk",
-  "sha256": "7bb73a14a7d6488fc9de4a086f8789ac3f04fd2daf3cf2163199bb17802596e2",
-  "notes": "Clavier : apostrophes oubliées, lettres manquantes et mots collés mieux corrigés (« cestvdevant » devient « c'est devant »). Texte dicté inséré plus vite sur PC et Android. Une question dictée est transcrite telle quelle, sans réponse de l'IA. PC : les mots en direct s'arrêtent net au relâchement des touches. IA de secours : clé vérifiée à l'enregistrement."
+  "versionCode": 20,
+  "versionName": "0.2.18",
+  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.18/dicta-0.2.18.apk",
+  "sha256": "3754befe902938092187b64c361f66c17366890c2b4d3ee5fc079ca8fc46301e",
+  "notes": "Moins d'appels au service de transcription : les dictées courtes partent en un seul envoi, et la relecture IA du clavier ne s'active que sur les phrases douteuses."
 }
