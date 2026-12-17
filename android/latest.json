@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "0.2.20",
-  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.20/dicta-0.2.20.apk",
-  "sha256": "350633bede34bbadfa41484580d1e53e63dcdb284cfd83902a3b7c37ad0ff539",
-  "notes": "Clavier : l'heure (« 9h ») et les unités ne sont plus corrigées. Les mots coupés par la barre d'espace sont recollés, et les mots absents du dictionnaire sont mieux respectés."
+  "versionCode": 23,
+  "versionName": "0.2.21",
+  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.21/dicta-0.2.21.apk",
+  "sha256": "15cf132aafd13dcfc6da00267ec47cec178c1b9bfec9cf0bdfcfda37e493e070",
+  "notes": "Clavier : la dictée s'arrête dès qu'on touche une touche ; Entrée insère le texte puis envoie ; dictée annulée quand le message part."
 }
