@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "0.2.19",
-  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.19/dicta-0.2.19.apk",
-  "sha256": "85aa7dbb22eeb773856164115ecb451a8ca975962513ebe25c6c4d4725d35acc",
-  "notes": "Presse-papiers : le texte collé est toujours le texte dicté, et votre copie est remise ensuite. Délai réduit entre la fin de la dictée et l'insertion, sur PC et sur téléphone."
+  "versionCode": 22,
+  "versionName": "0.2.20",
+  "url": "https://github.com/jocaps-gif/dicta-releases/releases/download/v0.2.20/dicta-0.2.20.apk",
+  "sha256": "350633bede34bbadfa41484580d1e53e63dcdb284cfd83902a3b7c37ad0ff539",
+  "notes": "Clavier : l'heure (« 9h ») et les unités ne sont plus corrigées. Les mots coupés par la barre d'espace sont recollés, et les mots absents du dictionnaire sont mieux respectés."
 }
